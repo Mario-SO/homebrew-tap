@@ -1,8 +1,8 @@
 class Pc < Formula
   desc "Terminal matchup matrix for Pokemon Champions and VGC planning"
   homepage "https://github.com/Mario-SO/pokemon-champions-matrix"
-  url "https://github.com/Mario-SO/pokemon-champions-matrix/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "40900a026ac403d82aca85875e812d846983e6a41237265533141ba03513ffd2"
+  url "https://github.com/Mario-SO/pokemon-champions-matrix/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "621d37171038c1a1ed027cbd7ca77148cd07303738ca6d8a2c7d2ccfb2e8a3aa"
   license "MIT"
   head "https://github.com/Mario-SO/pokemon-champions-matrix.git", branch: "main"
 
